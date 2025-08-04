@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GOVIN Accounting Services</title>
+  <style>
+    :root {
+      --primary: #1f4959;
+      --accent: #5c7c89;
+      --bg: #f0f4f8;
+      --text: #1a2b3c;
+    }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+    }
+    header {
+      background-color: var(--primary);
+      color: white;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+    }
+    .logo::before {
+      content: '\1F4B0';
+      margin-right: 10px;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { color: var(--accent); }
+    .hero {
+      background: linear-gradient(to right, var(--primary), var(--accent));
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 42px; margin-bottom: 10px; }
+    .hero p { font-size: 18px; }
+    .section {
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 0.3s;
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    @keyframes fadeIn { to { opacity: 1; } }
+    .services, .reviews, .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      flex: 1 1 300px;
+    }
+    .about p, .about ul, .about h3 {
+      flex: 1 1 100%;
+      line-height: 1.6;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 20px;
+    }
+    input, textarea, button {
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+    input:focus, textarea:focus {
+      border-color: var(--accent);
+      outline: none;
+      box-shadow: 0 0 5px var(--accent);
+    }
+    button {
+      background-color: var(--accent);
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+    button:hover {
+      background-color: #4e6e79;
+      transform: scale(1.05);
+    }
+    @media (max-width: 600px) {
+      .services, .reviews, .about { flex-direction: column; }
+    }
+    footer {
+      background: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    footer .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 10px;
+    }
+    footer .social-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 24px;
+    }
+    footer .social-links a:hover { color: var(--accent); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">GOVIN Accounting Services</div>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Professional Accounting</h1>
+  <p>Helping sole traders, startups and SMEs stay financially healthy & compliant.</p>
+</section>
+
+<section class="section" id="about">
+  <h2>About GOVIN Accounting Services</h2>
+  <div class="about">
+    <p>At GOVIN Accounting Services, we’re more than just number crunchers — we’re your trusted financial partners. Based in Australia, we proudly serve individuals, small businesses, and growing enterprises across the country with clarity, integrity, and personalised attention.</p>
+    <h3>Who We Are</h3>
+    <p>GOVIN was founded with one simple goal: to make accounting straightforward, stress-free, and tailored to your needs. We understand that no two clients are the same, and that’s why we offer solutions that are as unique as the people and businesses we serve.</p>
+    <p>Our team is made up of experienced professionals who bring deep industry knowledge, a strong understanding of Australian tax regulations, and a genuine commitment to helping you succeed — whether you’re managing your first ABN or expanding your company.</p>
+    <h3>What We Do</h3>
+    <ul>
+      <li>Individual & Business Tax Returns</li>
+      <li>BAS & GST Lodgements</li>
+      <li>Payroll Services</li>
+      <li>Bookkeeping & Cloud Accounting</li>
+      <li>Business Structuring & Advisory</li>
+      <li>Superannuation & SMSF Services</li>
+      <li>ATO Compliance & Representation</li>
+    </ul>
+    <p>Whether you're self-employed, running a startup, or managing a large operation, we’ll provide the financial clarity and support you need to make confident decisions.</p>
+    <h3>Our Approach</h3>
+    <p>At GOVIN, we believe in building long-term relationships based on transparency and trust. Our approach is proactive, not reactive — we don’t just handle your books; we help you grow.</p>
+    <p>We use the latest accounting technology to keep things efficient and accurate, while maintaining a personal, one-on-one service that larger firms often overlook.</p>
+    <h3>Why Choose Us?</h3>
+    <ul>
+      <li>✔ Australian Expertise – We know the ins and outs of Australian tax law and compliance.</li>
+      <li>✔ Personalised Service – Your goals become our goals.</li>
+      <li>✔ Affordable & Transparent Pricing – No hidden fees, ever.</li>
+      <li>✔ Ongoing Support – We’re here year-round, not just at tax time.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card"><h3>Tax Preparation & BAS</h3><p>Accurate and timely tax services.</p></div>
+    <div class="card"><h3>Bookkeeping & Payroll</h3><p>Cloud bookkeeping with Xero or MYOB.</p></div>
+    <div class="card"><h3>New Business Setup</h3><p>ABN, GST, and company formation.</p></div>
+    <div class="card"><h3>Financial Advisory</h3><p>Insightful reports and strategy.</p></div>
+  </div>
+</section>
+
+<section class="section" id="reviews">
+  <h2>Client Testimonials</h2>
+  <div class="reviews">
+    <div class="card"><p>"Amazing support and clarity!"</p><strong>- Alicia T., Brisbane</strong></div>
+    <div class="card"><p>"Great for tradies like me!"</p><strong>- James R., Gold Coast</strong></div>
+    <div class="card"><p>"No more tax stress!"</p><strong>- Monica L., Melbourne</strong></div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <form action="thankyou.html" method="get">
+    <input type="text" name="name" placeholder="Your Name" required />
+    <input type="email" name="email" placeholder="Your Email" required />
+    <textarea name="message" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+  <p><strong>Phone:</strong> +61 4 82999 1234<br/>
+     <strong>Email:</strong> contact@govinaccounting.com.au<br/>
+     <strong>Address:</strong> Level 5, 123 George Street, Sydney NSW 2000</p>
+</section>
+
+<footer>
+  &copy; 2025 GOVIN Accounting. Based in Sydney, Serving all of Australia.
+  <div class="social-links">
+    <a href="#">📘</a>
+    <a href="#">🐦</a>
+    <a href="#">🔗</a>
+  </div>
+</footer>
+
+</body>
+</html>
